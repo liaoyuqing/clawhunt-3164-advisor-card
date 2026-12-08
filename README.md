@@ -11,7 +11,7 @@
 | `dist/招商顾问速查卡-A4双面.pdf` | 打印稿，A4 纵向 2 页（正面 1/2、背面 2/2），可直接双面打印 |
 | `dist/招商顾问速查卡-A4双面.pptx` | 可编辑源文件，PowerPoint / WPS / LibreOffice 均可改字改色 |
 | `docs/evidence/front.png`、`docs/evidence/back.png` | 由 PDF 渲染的页面预览（150 dpi），用于快速核对版面 |
-| `docs/checks/build.log`、`export.log`、`verify.log` | 构建、导出、自检的真实命令输出 |
+| `docs/checks/` 下的 `build.log`、`export.log`、`verify.log`、`render.log` | 构建、导出、自检与预览的真实命令输出 |
 
 ## 目录结构
 

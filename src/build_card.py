@@ -172,7 +172,6 @@ def _fill_cell(cell, fill: str) -> None:
 def table(slide, y: float, cols: list[float], rows: list[list[tuple]],
           head: tuple[str, ...] | None, size: float = BODY,
           head_fill: str = ACCENT, cell_pad: float = 0.13,
-          first_col_fill: list[str] | None = None,
           min_row_h: float = 0.62) -> float:
     """rows: 每行每列一个 (文本, 粗体, 颜色) 元组。返回表格底部 y。"""
     n_rows = len(rows) + (1 if head else 0)
@@ -207,10 +206,7 @@ def table(slide, y: float, cols: list[float], rows: list[list[tuple]],
         bg = "FFFFFF" if ri % 2 == 0 else BAND
         for ci, (txt, bold, color) in enumerate(row):
             cell = tbl.cell(r0 + ri, ci)
-            fill = bg
-            if first_col_fill and ci == 0 and first_col_fill[ri]:
-                fill = bg
-            _fill_cell(cell, fill)
+            _fill_cell(cell, bg)
             _cell_border(cell)
             _write_cell(cell, txt, body_font, bold, color, cell_pad)
     return y + total_h
