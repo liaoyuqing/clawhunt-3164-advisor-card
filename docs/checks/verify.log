@@ -1,0 +1,33 @@
+﻿[PASS] S0-01 幻灯片数为双面 2 页: slides=2
+[PASS] S0-02 页面为 A4 纵向 21.00 x 29.70 cm: size=21.00 x 29.70 cm
+[PASS] AC1-01 正面分级表存在（表头含判断标准与跟进时限）且为表头加三级: rows=4
+[PASS] AC1-02 三级依次为 A 级 / B 级 / C 级: levels=['A 级', 'B 级', 'C 级']
+[PASS] AC1-03 每级都写了判断标准，且每行不少于 12 个字: criteria_chars=35,37,26
+[PASS] AC1-04 A 级跟进时限为当天: A 级=当天跟进：当日 24:00 前完成首次有效触达并写入 CRM
+[PASS] AC1-05 B 级跟进时限为 3 个工作日内: B 级=3 个工作日内首次跟进，此后每 7 天跟进一次
+[PASS] AC1-06 C 级跟进时限为每月 1 次: C 级=每月 1 次：每月首个工作周内完成一次触达
+[PASS] AC1-07 正面写明官网线索首次联系时限为 1 个工作日内: count_1workday=2
+[PASS] AC1-08 正面列出 8 个线索状态及其推进条件: data_rows=8
+[PASS] AC1-09 已到访状态的推进条件为须有到访记录: row=['已到访 Visited']
+[PASS] AC1-10 方案中状态的推进条件为方案已发出: row=['方案中 Proposal']
+[PASS] AC2-01 背面审批表为 4 级（表头加 4 行）: rows=5
+[PASS] AC2-02 四级编号连续为 1 至 4: labels=['1 级 标准价', '2 级 权限内折扣', '3 级 超权限折扣', '4 级 特殊条款']
+[PASS] AC2-03 每级都写明审批人岗位（含岗位名）: posts=无需审批（招商顾问本人提交） / 招商顾问本人 / 招商主管 / 法务专员（财务复核金额口径）
+[PASS] AC2-04 四级情形与审批人岗位一一对应: per_row=[True, True, True, True]
+[PASS] AC2-05 背面写明房态预留最长 7 天且到期自动释放: count_7day=3
+[PASS] AC2-06 背面写明电子签合同 5 步: step_marks=5
+[PASS] AC2-07 背面写明 AI 助理三条规则（复核队列 / 不得直接外发 / 不计算金额）: three_rules=all matched
+[PASS] AC3-01 全卡不含具体价格与折扣比例数字: hits=0 by_kind={} sample=[]
+[PASS] AC3-02 全卡不使用百分号字符: percent=0
+[PASS] AC3-03 全卡统一以《当期价目表》指代价格: occurrences=7
+[PASS] AC4-01 全部文字 run 都显式设定了字号: runs_without_size=0 runs=141
+[PASS] AC4-02 源文件最小字号不小于 9pt: min_pt=9.00 runs=141
+[PASS] AC4-03 不存在小于 9pt 的文字: below_9pt=0
+[PASS] S0-03 所有形状都在页面范围内: overflow=[]
+[PASS] PDF-01 PDF 打印稿为 2 页: pages=2
+[PASS] PDF-02 每页为 A4 尺寸 595.3 x 841.9 pt: boxes=[(595.3, 841.9), (595.3, 841.9)]
+[PASS] PDF-03 第 1 页渲染出正面内容（线索分级 / 线索状态）: chars=1213
+[PASS] PDF-04 第 2 页渲染出背面内容（报价审批 / 电子签）: chars=1120
+[PASS] PDF-05 打印稿同样不含价格与折扣比例数字: hits=[]
+------------------------------------------------------------------------
+checks=31 passed=31 failed=0
